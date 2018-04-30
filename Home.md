@@ -6,3 +6,6 @@
   - SRS - Std 830 [v1](https://docs.google.com/document/d/1K5gh5pI7e_zcSRxpca6FpyJvF_Vj5l94WPd-ufIvNiA/edit?usp=sharing) [v2](https://docs.google.com/document/d/1zII70X666mnh2u0648AkShPZZfp7DPgJq7pKhAivuuw/edit?usp=sharing)
 ### Entrega 2:
   - [Diseño de Datos](https://docs.google.com/document/d/1Zj0dA7xXhjf1Oe8nflrM4kmI8iEn646sK4xukHip7YM/edit?usp=sharing)
+### Entrega 3:
+  - [Plan de Gestión de Proyecto]()
+  - [Riesgos]()
