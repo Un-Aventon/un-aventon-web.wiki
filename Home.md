@@ -8,4 +8,4 @@
   - [Diseño de Datos](https://docs.google.com/document/d/1Zj0dA7xXhjf1Oe8nflrM4kmI8iEn646sK4xukHip7YM/edit?usp=sharing)
 ### Entrega 3:
   - [Plan de Gestión de Proyecto](https://docs.google.com/document/d/1vPyiU8iUCibri7-cFjtw0Qh4aEFILf5n3jNEMTUhFTQ/edit?usp=sharing)
-  - [Riesgos]()
+  - [Anexo Administración del Tratamiento de Riesgos]()
