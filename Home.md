@@ -1,4 +1,4 @@
-# Wiki de un aventon
+# Wiki de "Un Aventón"
 
 ### Entrega 1: 
   - Entrevista 1 [v1](https://docs.google.com/document/d/1ul1zkLj-o0uBTNdHPKCQn0pjvDGDXKX87A0AHP9ffpU/edit?usp=sharing) [v2](https://docs.google.com/document/d/1G873gptyyA6KnyGzksTRhDuSd9qU8FhQcPjXhqvQkpo/edit?usp=sharing)
