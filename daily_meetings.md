@@ -15,3 +15,20 @@
 
  ## *_¿Qué dificultades/problemas hubo?_*
         - Ninguna.
+
+# Daily meeting del dia 19/05/18
+
+ ## *_¿En qué se trabajó ayer?_*
+  ###  *Se trabajo en:*
+        - El Alta de vehiculos.
+        - Alta de usuarios.
+        - Modificar datos del perfil.
+
+ ## *_¿En qué se va a trabajar hoy?_*
+  ###  *Se trabajará en:*
+        - Listado de vehiculos.
+        - Modificación de vehiculos.
+        - Eliminar Vehiculo.
+
+ ## *_¿Qué dificultades/problemas hubo?_*
+        - Ninguna.
