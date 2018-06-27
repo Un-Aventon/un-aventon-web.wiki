@@ -89,3 +89,35 @@
         
  ## *_¿Qué dificultades/problemas hubo?_*
         -
+
+---
+
+# Daily meeting del dia 19/06/18
+## *_¿En qué se trabajó ayer?_*
+  ###  *Se trabajo en:*
+        El alta de viaje general
+        La vista de viajes disponibles
+        Correcciones en la logica de postulaciones a viajes
+
+## *_¿En qué se va a trabajar hoy?_*
+  ###  *Se trabajara en:*
+        El alta de viajes recurrentes
+        La vista de mis viajes y mis postulaciones como usuario
+        
+ ## *_¿Qué dificultades/problemas hubo?_*
+        -
+
+---
+
+# Daily meeting del dia 22/06/18
+## *_¿En qué se trabajó ayer?_*
+  ###  *Se trabajo en:*
+        La moficiacion de un viaje
+        La vista grafica de calificacion
+
+## *_¿En qué se va a trabajar hoy?_*
+  ###  *Se trabajara en:*
+        La baja de un viaje
+        
+ ## *_¿Qué dificultades/problemas hubo?_*
+        -
