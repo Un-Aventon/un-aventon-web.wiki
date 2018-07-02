@@ -121,3 +121,19 @@
         
  ## *_¿Qué dificultades/problemas hubo?_*
         -
+
+
+---
+
+# Daily meeting del dia 29/06/18
+## *_¿En qué se va a trabajar hoy?_*
+  ###  *El equipo se reunió a planificar el tercer sprint*
+        Se hizo la rotación de Scrum Master.
+        Se llevaron a cabo las mediciones del esfuerzo esperado para cada historia.
+        Se eliminaron algunas historias innecesarias para el avance del proyecto.
+        Se corrigieron las reglas de negocio de algunas historias a implementar.
+        Se planteo una fecha limite de entrega, la cual será para la primera semana del mes de Agosto.
+
+ ## *_¿Qué dificultades/problemas hubo?_*
+        Surgieron dudas en cuanto a como llevar a cabo la implementación de algunas historias, como por ejemplo, la 
+        historia "Recuperar Contraseña".
