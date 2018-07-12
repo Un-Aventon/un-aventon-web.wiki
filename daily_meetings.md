@@ -145,8 +145,32 @@
 ## *_¿En qué se va a trabajar hoy?_*
   ###  *El equipo se reunió con el cliente*
         Se validó la funcionalidad de las historias "Realizar pregunta" y "Responder Pregunta".
-        El equipo siguió revisando las reglas de negocio de las historias "Ver calificaciones pendientes" y "Calificar Usuario"
+        El equipo siguió revisando las reglas de negocio de las historias "Ver calificaciones pendientes" y "Calificar Usuario".
         Se discutió la posible implementación de las dos historias anteriores, identificando que le interesaba al cliente tomando en cuenta sus sugerencias. Entre el equipo y el cliente llegamos a la conclusión que era necesario realizar una vista particular para las calificaciones, y desde allí poder efectuar la manipulación de las mismas.
 
  ## *_¿Qué dificultades/problemas hubo?_*
         Se nos solicitó que lleváramos a cabo mínimos cambios en la estética de las historias "Realizar pregunta" y "Responder Pregunta".
+
+
+---
+
+# Daily meeting del dia 10/07/18
+## *_¿En qué se va a trabajar hoy?_*
+        El equipo comenzó la implementación de la historias "Ver calificaciones pendientes".
+        Se planteó una vista que permita al usuario ver tanto sus calificaciones pendientes en rol de "copiloto" así como también que pueda ver sus calificaciones pendientes en viajes cuyo rol de participación fue de "piloto". Se listan detalles básicos de cada viaje, como por ejemplo, el origen y destino de dichos viajes así como también su fecha de partida, de modo tal que sea intuitivo para la experiencia de usuario general.
+
+ ## *_¿Qué dificultades/problemas hubo?_*
+        No se presentaron inconvenientes a la hora de implementar la historia anteriormente mencionada.
+
+
+---
+
+# Daily meeting del dia 11/07/18
+## *_¿En qué se va a trabajar hoy?_*
+        El equipo comenzó la implementación de la historias "Calificar usuario".
+        El desarrollo de esta historia involucró la creación de una vista que permita calificar a los usuarios "Copilotos" de forma individual, y también se planteó como idea ofrecerle a los usuarios que fueran "pilotos" de viajes la posibilidad de que puedan efectuar calificaciones grupales, es decir, la misma calificación y comentario para todo el grupo del viaje (sus copilotos) en cuestión. Por ultimo, también se planteó una vista que permita calificar a los usuarios que fueron "Pilotos" de algún viaje. 
+        Ademas de los desarrollos de las vistas anteriormente descritas, la lógica de las mismas también fue implementada.
+
+ ## *_¿Qué dificultades/problemas hubo?_*
+        No se presentaron inconvenientes a la hora de implementar la historia anteriormente mencionada. Solo se debería validar que la funcionalidad sugerida (calificación grupal) es lo que el cliente necesita.
+
