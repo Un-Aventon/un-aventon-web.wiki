@@ -137,3 +137,16 @@
  ## *_¿Qué dificultades/problemas hubo?_*
         Surgieron dudas en cuanto a como llevar a cabo la implementación de algunas historias, como por ejemplo, la 
         historia "Recuperar Contraseña".
+
+
+---
+
+# Daily meeting del dia 06/07/18
+## *_¿En qué se va a trabajar hoy?_*
+  ###  *El equipo se reunió con el cliente*
+        Se validó la funcionalidad de las historias "Realizar pregunta" y "Responder Pregunta".
+        El equipo siguió revisando las reglas de negocio de las historias "Ver calificaciones pendientes" y "Calificar Usuario"
+        Se discutió la posible implementación de las dos historias anteriores, identificando que le interesaba al cliente tomando en cuenta sus sugerencias. Entre el equipo y el cliente llegamos a la conclusión que era necesario realizar una vista particular para las calificaciones, y desde allí poder efectuar la manipulación de las mismas.
+
+ ## *_¿Qué dificultades/problemas hubo?_*
+        Se nos solicitó que lleváramos a cabo mínimos cambios en la estética de las historias "Realizar pregunta" y "Responder Pregunta".
