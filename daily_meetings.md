@@ -174,3 +174,71 @@
  ## *_¿Qué dificultades/problemas hubo?_*
         No se presentaron inconvenientes a la hora de implementar la historia anteriormente mencionada. Solo se debería validar que la funcionalidad sugerida (calificación grupal) es lo que el cliente necesita.
 
+
+---
+
+# Daily meeting del dia 15/07/18
+## *_¿En qué se va a trabajar hoy?_*
+        El equipo comenzó la implementación de la historias "Ver pagos pendientes".
+        Se planteó una vista que mostrará en una columna los viajes que el usuario debe pagar, mostrando detalles de los mismos (origen, destino y fecha), y en otra columna los viajes que ya fueron pagados, de forma tal que el usuario sea capaz de llevar una constancia de los mismos.
+
+ ## *_¿Qué dificultades/problemas hubo?_*
+        Hubo que solucionar ciertos bugs que se detectaron en la historia "ver calificaciones pendientes" relacionadas con el orden en que se mostraban las calificaciones pendientes.
+
+
+---
+
+# Daily meeting del dia 19/07/18
+## *_¿En qué se va a trabajar hoy?_*
+        El equipo comenzó la implementación de la historia "Visualizar pagos" del administrador.
+        Se planteó una vista que incluyera una tabla con los cobros históricos de "UnAventón" con información referente a quienes efectuaron los pagos, la fecha y el monto cobrado. Se muestra también un balance histórico. Por último, se incorporó un formulario que permita filtrar los pagos entre dos fechas que sean de interés para el administrador de turno, incorporando un balance parcial entre dichas fechas.
+
+ ## *_¿Qué dificultades/problemas hubo?_*
+       El equipo no tuvo que solucionar ningún error ese día.
+
+
+---
+
+# Daily meeting del dia 23/07/18
+## *_¿En qué se va a trabajar hoy?_*
+        -El equipo continuó el desarrollo de la historia "Ver perfil de otro usuario" iniciada en la segunda demo.
+        En relación a la vista, la misma cuenta con un contador que representa el puntaje de dicho usuario en el momento en que es consultada (la suma de los puntajes positivos, regulares y negativos). Además, incorpora una serie de barras que indican el porcentaje de calificaciones positivas, regulares y malas del usuario. Por ultimo, se incorpora una sección en donde se muestran en detalle sus calificaciones incluyendo los comentarios de las calificaciones y la fecha en la que fueron efectuados.
+        -El equipo desarrolló la funcionalidad "Realizar pago".
+         Resulta ser una extensión natural de la historia "Ver pagos pendientes" en la cual se incorporan formularios para poder efectuar los pagos, los cuales solicitan datos como el número de tarjeta, fecha de vencimiento de la misma y código de seguridad. Se valida la misma y en función del resultado de dicha validación se le indica al usuario si el pago fue exitoso o no.
+
+ ## *_¿Qué dificultades/problemas hubo?_*
+       Se solucionaron ciertas inconsistencias en la base de datos y los archivos fuente de login, registro, etc. que ocasionalmente podían tener efectos laterales en el flujo de ejecución de la sesión de usuario.
+
+
+---
+
+# Daily meeting del dia 31/07/18
+## *_¿En qué se va a trabajar hoy?_*
+       -El equipo desarrolló la historia "Eliminar cuenta".
+        Consta de un simple formulario el cual solicita la contraseña del usuario (por cuestiones de seguridad) y una vez validada la autenticidad del usuario se procede a dar de baja todas sus postulaciones pendientes y aceptadas a viajes, efectuar la cancelación de los viajes publicados y de todas las postulaciones a sus viajes. Toda la lógica descrita anteriormente se hace de forma automática. 
+        
+ ## *_¿Qué dificultades/problemas hubo?_*
+       Se detectó y corrigió un error en la implementación de la historia "visualizar pagos del admin" en la cual el admin podía ver los pagos realizados y los no realizados (esto último fue un efecto indeseado).
+
+
+---
+
+# Daily meeting del dia 01/08/18
+## *_¿En qué se va a trabajar hoy?_*
+       -El equipo desarrolló la historia "Recuperar Contraseña".
+       La misma cuenta con vista la cual solicita al usuario que le proporcione un email (registrado en el sistema) para poder enviarle un link con una URI la cual lo redirige a otro formulario para que pueda ingresar una nueva contraseña.
+        
+ ## *_¿Qué dificultades/problemas hubo?_*
+      Se encontraron errores en la historia "realizar pago" los cuales no llevaban a cabo correctamente la validación de los datos que proporcionaba el usuario.
+
+
+---
+
+# Daily meeting del dia 02/08/18
+## *_¿En qué se va a trabajar hoy?_*
+       -El equipo comenzó las tareas de pruebas unitarias y de integración de todas las historias desarrolladas en el tercer sprint
+       Consistió en una revisión profunda del funcionamiento de todas las historias propuestas para el sprint actual, incluyendo otras del segundo sprint. 
+       -Se efectuó la preparación de una base de datos para la tercer demo.
+        
+ ## *_¿Qué dificultades/problemas hubo?_*
+      Se encontraron bugs en múltiples historias como "eliminar cuenta", "publicar viaje", "ver detalles del viaje", "visualizar pagos del admin", etc. los cuales generaban mal funcionamiento de ciertas restricciones del sistema (ej: Un usuario pagaba todos sus viajes terminados y el sistema seguía sin otorgarle la posibilidad de cargar un nuevo viaje o de unirse a un nuevo viaje).
